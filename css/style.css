@@ -1,10 +1,43 @@
 
+:root{
+
+    --primary-color: #00100B;
+    --secondary-color: #B74F6F;
+    --third-color: #41658A;
+    --forth-color: #2E0219;
+
+    --text-color: #C7D6D5;
+
+}
+
+
 
 *{
     padding: 0;
     margin: 0;
     font-size: 1.23rem;
 }
+
+body{
+    background-color: var(--forth-color);
+}
+
+h2{
+    font-size: 1.5rem;
+}
+
+h1, h2, h3, p{
+    color: var(--text-color);
+}
+
+a{
+    text-decoration: 3px underline var(--secondary-color);
+    color: var(--text-color);
+    background-color: var(--forth-color);
+    padding: 0.1rem;
+    margin-top: 1em;
+}
+
 
 /*Navigation bar*/
 nav ul{
@@ -15,18 +48,20 @@ nav ul{
     justify-content: center;
 }
 nav a{
-    color: black;
+    color: var(--text-color);
     display: flex;
     padding: 0.3em 1em;
     text-decoration: none;
+    background-color: rgba(255, 255, 255, 0);
 }
 
 a:hover{
-    background-color: rgb(124, 124, 168);
+    background-color: var(--secondary-color);
     transform: scale(1.07);
-    transform: rotate(1deg);
+
     transition: 0.5s;
 }
+
 
 
 
@@ -37,33 +72,219 @@ a:hover{
 /*Sections*/
 
 /*Introduction*/
+.introduction-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
 
+.introduction-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 70vw;
+}
+
+.introduction-card h1{
+    font-size: 2.5rem;
+}
+.introduction-card p{
+    font-size: 2rem;
+}
 
 
 
 
 /*Top two projects*/
 .top-projects-container{
-    background-color: beige;
     display: flex;
     flex-direction: column;
-    width: auto;
 }
 .top-projects-container .top-card{
     display: flex;
     align-items: center;
-    margin: 1rem;
-    background-color: aqua;
+    
+    
+    margin: 1rem auto;
+    background-color: var(--third-color);
+    width: 95vw;
     
 }
+.top-card .div-links{
+    display: flex;
+    margin: 0 1rem;
+    gap: 1em;   
+
+}
+
 .top-card img{
     width: 100%;
+    margin-left: -0.5rem;
+    padding: 0;
+}
+.top-card p, .top-card h2{
     margin: 0 1rem;
 }
 
+.top-card a{
+    background-color: var(--third-color);
+}
+
+/*General Projects Section*/
+.projects-container{
+
+    background-color: var(--secondary-color);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    background-color: var(--forth-color);
+    flex: 0 1 27rem;
+    margin: 1rem;
+    padding: 2.4rem 1rem;
+    box-sizing: border-box;
+}
+
+.card p{
+    font-size: 1rem;
+}
+
+.card img{
+    width: 100%;
+    margin-bottom: 1.4rem;
+}
 
 
+/*Form*/
+.form-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 2em;
+    background-color: var(--forth-color);
+    color: var(--text-color);
+    
+}
+.form-container h2, .form-container form{
+    margin: auto;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 50vw;
+}
+
+.frm-lb-spacing{
+    margin: 0rem 2rem;
+    margin-bottom: 1rem;
+}
+
+
+#btn-form{
+    width: 6rem;
+}
 
 
 
 /*Footer*/
+footer{
+    height: 30vh;
+    background-color: var(--secondary-color);
+}
+
+
+
+/*Media Queries*/
+
+/*Phone*/
+@media(max-width: 599px){
+
+    /*Sections*/
+    /*navbar --- Needs to become hamburger in future*/
+    nav ul{
+        flex-wrap: wrap;
+    }
+
+    /*Introduction*/
+    .introduction-card h1{
+    font-size: 1.4rem;
+    }
+    .introduction-card p{
+    font-size: 1rem;
+    }
+
+    /*Top two projects*/
+    .top-projects-container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        
+        
+    }
+
+    .top-projects-container .top-card{
+        display: flex;
+        flex-direction: column;
+        text-align: left;
+        
+        /*This makes the top cards size consistently and identically to the bottom cards.*/
+        width: calc(100% - 2rem);
+        max-width: 29rem;
+        margin: 1rem;
+        padding: 2.4rem 1rem;
+        box-sizing: border-box;
+        
+        
+    }
+    .top-card img{
+        width: 100%;
+        margin: 0 0 1.4rem;
+    }
+    .top-card p, .top-card h2, .card p, .card h3{
+        margin: 0rem;
+        font-size: 1rem;
+    }
+    
+    .top-card:nth-child(2) img{
+        order: -1;
+    }
+
+    .top-card .div-links{
+        margin: 0;
+    }
+
+    
+    
+
+}
+
+/*Tablet*/
+@media(min-width: 599px) and (max-width: 1280px){
+
+    /*Sections*/
+
+    /*Top two projects*/
+
+    .top-card img{
+        width: 100%;
+        margin: 0 0 1.4rem;
+    }
+
+    .top-card p, .top-card h2{
+        margin: 0 1rem;
+        font-size: 1rem;
+    }
+    .top-card h2{
+        font-size: 1.2rem;
+    }
+
+}
+
+

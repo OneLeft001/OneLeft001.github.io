@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jason Delorey</title>
- 
+
+ <link rel="icon" href="img/favicon.ico">
 <link rel="stylesheet" href="css/style.css">
    
 </head>
@@ -14,23 +15,26 @@
     <header>
         <nav>
             <ul>
-                <li><a href="">Home</a></li>
-                <li><a href="">Resume</a></li>
-                <li><a href="">itch.io</a></li>
-                <li><a href="">GitHub</a></li>
-                <li><a href="">LinkedIn</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Resume.pdf" target="_blank">Resume</a></li>
+                <li><a href="https://oneleft.itch.io/" target="_blank">itch.io</a></li>
+                <li><a href="https://github.com/OneLeft001" target="_blank">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/jasondelorey/" target="_blank">LinkedIn</a></li>
             </ul>
         </nav>
     </header>
 
     <!-- Introduction -->
-    <section>
+    <section class="introduction-container">
 
-        <div>
+        <div class="introduction-card">
 
-            <h1>Gameplay Programmer</h1>
-            <p>Hi, my name is Jason Delorey. I'm a programming professional; specializing in gameplay programming.</p>
-            <p class="btn">Contact Me</p>
+            <h1>Software Developer</h1>
+            <p>Author; Jason Delorey</p><p>I'm a programming professional; specializing in gameplay programming.</p>
+            <div>
+            <a href="#contact-me" class="btn">Contact Me</a>
+            <a href="Resume.pdf">Resume</a>
+            </div>
         </div>
 
     </section>
@@ -40,10 +44,18 @@
 
         <div class="top-card">
             <img src="img/placeHolder.png" alt="placeholder">
+            
             <div>
             <h2>Project Title</h2>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, tempore quis ipsa ratione ipsam temporibus natus odit. Eveniet aliquam dolores laudantium repellendus nulla, dolore consectetur suscipit quae ea qui commodi?</p>
+            
+
+            <div class="div-links">
+                <a href="" target="_blank">GitHub</a>
+                <a href="" target="_blank">itch.io</a>
             </div>
+            </div>
+        
         </div>
 
         <div class="top-card">
@@ -51,6 +63,10 @@
             <div>
             <h2>Project Title</h2>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla suscipit voluptates reprehenderit consectetur dicta, ab vel aperiam, molestias quae eaque, ipsum saepe culpa. Repellat dignissimos illum ullam aspernatur est fuga!</p>
+            <div class="div-links">
+            <a href="" target="_blank">GitHub</a>
+            <a href="" target="_blank">itch.io</a>
+            </div>
             </div>
             <img src="img/placeHolder.png" alt="placeholder">
         </div>
@@ -58,13 +74,70 @@
     </section>
 
     <!-- Other projects here -->
-    <section>
+    <section class="projects-container">
+
+        
+            <div class="card">
+                <img src="img/placeHolder.png" alt="placeholder">
+                <h3>Project Title</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod excepturi accusamus praesentium soluta mollitia! Accusamus, molestias! Nisi, animi accusantium cupiditate eos eaque ipsa quas explicabo? Iste inventore natus temporibus vero!</p>
+                <div>
+                <a href="" target="_blank">GitHub</a>
+                <a href="" target="_blank">itch.io</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/placeHolder.png" alt="placeholder">
+                <h3>Project Title</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod excepturi accusamus praesentium soluta mollitia! Accusamus, molestias! Nisi, animi accusantium cupiditate eos eaque ipsa quas explicabo? Iste inventore natus temporibus vero!</p>
+                <div>
+                <a href="" target="_blank">GitHub</a>
+                <a href="" target="_blank">itch.io</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/placeHolder.png" alt="placeholder">
+                <h3>Project Title</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod excepturi accusamus praesentium soluta mollitia! Accusamus, molestias! Nisi, animi accusantium cupiditate eos eaque ipsa quas explicabo? Iste inventore natus temporibus vero!</p>
+                <div>
+                <a href="" target="_blank">GitHub</a>
+                <a href="" target="_blank">itch.io</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/placeHolder.png" alt="placeholder">
+                <h3>Project Title</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod excepturi accusamus praesentium soluta mollitia! Accusamus, molestias! Nisi, animi accusantium cupiditate eos eaque ipsa quas explicabo? Iste inventore natus temporibus vero!</p>
+                <div>
+                <a href="" target="_blank">GitHub</a>
+                <a href="" target="_blank">itch.io</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/placeHolder.png" alt="placeholder">
+                <h3>Project Title</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod excepturi accusamus praesentium soluta mollitia! Accusamus, molestias! Nisi, animi accusantium cupiditate eos eaque ipsa quas explicabo? Iste inventore natus temporibus vero!</p>
+                <div>
+                <a href="" target="_blank">GitHub</a>
+                <a href="" target="_blank">itch.io</a>
+                </div>
+            </div>
+        
 
     </section>
 
     <!-- Contact Form -->
-     <section>
-        <form action=""></form>
+     <section class="form-container" id="contact-me">
+        <form>
+            <h2>Contact me</h2>
+            <label for="cname" class="frm-lb-spacing">Company Name</label>
+            <input type="text" class="frm-lb-spacing" id="cname" name="cname">
+            <label for="cemail" class="frm-lb-spacing">Company Email</label>
+            <input type="text" class="frm-lb-spacing" id="cemail" name="cemail">
+            <label for="comments" class="frm-lb-spacing">Comments</label>
+            <textarea rows="7" class="frm-lb-spacing" id="comments"></textarea>
+            <input type="submit" class="frm-lb-spacing" id="btn-form" value="Send">
+        </form>
      </section>
 
     <footer>
